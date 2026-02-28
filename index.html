@@ -1,0 +1,36 @@
+<html>
+<head><title> Form Resume </title></head>
+<body bgcolor ="#EB703D" >
+<center><h3> Enter Your Details </h3></center>
+<form action="https://formspree.io/f/mykdvkbr" method="POST">
+Name:&nbsp;
+<input type="text" name="First_name" size="20" maxlength="20" value="First name here"><br><br>
+Age:&nbsp;
+<input type="text" name="age" size="3"maxlength="3"><br><br>
+Sex:&nbsp;&nbsp;&nbsp;
+<input type="radio"name="sex"value="Male">Male
+<input type="radio" name="sex" value="Female">Female
+<fieldset>
+<legend> Nationality </legend>
+<select name="nationality" size="4">
+<option value="Indian" selected >Indian</option>
+<option value="British">British</option>
+<option value="German">German</option>
+<option value ="Srilankan">Srilankan</option>
+</select><br><br>
+Nativity:&nbsp;
+<input type="text" name="nativity"size="20"maxlength="20"><br><br>
+ District:&nbsp;
+<input type="text" name="district"size="20"maxlength="20">
+</fieldset><br>
+Hobbies:&nbsp;&nbsp;
+<input type="checkbox" name="hobby"value="Games">Playing games
+<input type="checkbox"name="hobby"value="Watching TV">Watching TV
+<input type="checkbox"name="hobby"value="Reading">Reading<br><br>
+<textarea rows="5" cols="25" name="address">Address
+</textarea><br><br>
+<input type="submit"value="submit">
+<input type="reset"value="reset">
+</form>
+</body>
+</html>
